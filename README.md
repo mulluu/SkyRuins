@@ -10,7 +10,7 @@
 
 <img width="1145" height="480" alt="gameplay" src="https://github.com/user-attachments/assets/3f7d7103-3010-4d14-b4c5-171f067794e1" />
 
-#Управление
+# Управление
 
 | Клавиши | Действие |
 | --- | --- |
