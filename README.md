@@ -4,7 +4,7 @@
 
 # Как запустить
 
-Нужно скачать zip-архив из [Releases](https://github.com/mulluu/SkyRuins/releases), а после распаковать и запустить приложение. Тестировался только на MacOS 27.
+Нужно скачать zip-архив из [Releases](https://github.com/mulluu/SkyRuins/releases), а после распаковать и запустить приложение. Тестировался только на MacOS 27
 
 # Геймплей
 
